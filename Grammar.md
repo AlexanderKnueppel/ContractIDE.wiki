@@ -1,0 +1,17 @@
+
+In the following chapter we are going to explain the properties of our defined Grammar.
+
+The Grammar supports first order logic and the laws of arithmetic. The operators of our logic have the following precedence
+1. "()" first the expression inside of parenthesis gets evaluated
+2. "!"  second is the negation operator
+3. "^"
+4. "*" "/"
+5. "+" "-"
+6. "==" "<=" ">=" "<" ">"
+7. "&" "|" "<>" "->"
+8. "\forall(array)(formula)" "\exists(array)(formula)"
+
+In case of several operators with the same precedence, the operator on the left gets evaluated first.
+The grammar is defined  [here](https://github.com/AlexanderKnueppel/ContractIDE/blob/develop/plugins/de.tu-bs.ccc.contracting.core/src/de/tu_bs/ccc/contracting/core/verification/grammar/FOLZ3.g4) .
+
+

@@ -1,5 +1,5 @@
 
-In the following chapter we are going to explain the properties of our defined Grammar.
+In the following chapter we are going to explain the properties of our Grammar. The Grammar should allow the User to define the properties of components in their contracts.
 
 The Grammar supports first order logic and the laws of arithmetic. The operators of our logic have the following precedence
 1. "()" first the expression inside of parenthesis gets evaluated
@@ -9,7 +9,8 @@ The Grammar supports first order logic and the laws of arithmetic. The operators
 5. "+" "-"
 6. "==" "<=" ">=" "<" ">"
 7. "&" "|" "<>" "->"
-8. "\forall(array)(formula)" "\exists(array)(formula)"
+8. "\forall(index; formula for the index)(formula << mainly referencing an array>>)" 
+"\exists(index; formula for the index)(formula << mainly referencing an array>>)"
 
 In case of several operators with the same precedence, the operator on the left gets evaluated first.
 The grammar is defined  [here](https://github.com/AlexanderKnueppel/ContractIDE/blob/develop/plugins/de.tu-bs.ccc.contracting.core/src/de/tu_bs/ccc/contracting/core/verification/grammar/FOLZ3.g4) .

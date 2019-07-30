@@ -20,7 +20,7 @@ The Syntax for the following syntax parts is the following,
 * (\forall Type boundVariable; (Type boundVariable2;)* condition²; formula)
 * (\exists Type boundVariable; (Type boundVariable2;)* condition²; formula)
 
-2 - [can be every formula that results in a boolean value]
+2 - [can be every formula that results in a boolean value and is used to limit the range application of the formula]
 
 * (\min Type boundVariable; lowerbound³;upperbound³;formula)
 * (\max Type boundVariable; lowerbound³;upperbound³;formula)

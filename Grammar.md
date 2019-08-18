@@ -49,7 +49,6 @@ The Syntax for the following commands is the following,
 										<td>formula</td> 
 										<td>)</td>
 									</tr>
-
 								</table>
 
 2 - [can be every formula that results in a boolean value and is used to limit the range application of the formula]

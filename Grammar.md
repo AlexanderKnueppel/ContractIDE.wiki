@@ -19,9 +19,9 @@ The Syntax for the following syntax parts is the following,
 * (\forall Type boundVariable; (Type boundVariable2;)* condition²; formula)
 * (\exists Type boundVariable; (Type boundVariable2;)* condition²; formula)
 <table>
-    <tr><td>(</td>
+    <tr>
+<td>(</td>
         <td><p>\exists<\p><p>\forall<p></td>
-		
 		<td>Type boundVariable; +</td>
 		<td>condition²;</td>
 		<td>formula</td> 

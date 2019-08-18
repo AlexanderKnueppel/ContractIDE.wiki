@@ -28,6 +28,41 @@ precedence
 	</tr>
 </table>
 
+The terms referenced by the operator can be,
+<table>
+	<tr>
+		<td>
+			<p>true</p>
+			<p>false</p>
+		</td>
+	</tr>
+	<tr>
+		<td>trivialPort</td>
+	</tr>
+	<tr>
+		<td>port.property</td><td>eg. Port timing or other properties of the port</td>
+	</tr>
+	<tr>
+		<td>PortArray[arrayelement]</td>
+	</tr>
+	<tr>
+		<td>componentproperty</td>
+	</tr>
+	<tr>
+		<td>"String"</td>
+	</tr>
+	<tr>
+		<td>term</td>
+	</tr>
+	<tr>
+		<td>formula</td>
+	</tr>
+	<tr>
+		<td>Service.Funktion(Parameters)</td>
+	</tr>
+	
+</table>
+
 
 In case of several operators with the same precedence, the operator on the left gets evaluated first.
 The grammar is defined

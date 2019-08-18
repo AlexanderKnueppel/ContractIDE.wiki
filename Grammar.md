@@ -27,3 +27,11 @@ The Syntax for the following syntax parts is the following,
 * (\sum Type boundVariable; lowerbound³;upperbound³;formula)
 
 3 - [can be every formula that results in an int or just an int variable or value]
+<table>
+    <tr>
+        <td>(\min Type boundVariable; lowerbound³;upperbound³;formula)</td> 
+ <td>(\max Type boundVariable; lowerbound³;upperbound³;formula)</td> 
+ <td>(\product Type boundVariable; lowerbound³;upperbound³;formula)</td> 
+ <td>(\sum Type boundVariable; lowerbound³;upperbound³;formula)</td> 
+    </tr>
+</table>

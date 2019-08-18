@@ -60,6 +60,9 @@ The terms referenced by the operator can be,
 	<tr>
 		<td>Service.Funktion(Parameters)</td>
 	</tr>
+        <tr>
+		<td>Number</td>
+	</tr>
 	
 </table>
 

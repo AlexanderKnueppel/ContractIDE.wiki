@@ -18,6 +18,18 @@ The Syntax for the following syntax parts is the following,
 
 * (\forall Type boundVariable; (Type boundVariable2;)* condition²; formula)
 * (\exists Type boundVariable; (Type boundVariable2;)* condition²; formula)
+<table>
+    <tr>
+        <td><p>\exists<\p><p>\forall<p></td>
+		<td>(</td>
+		<td> Type boundVariable; <italic>&sup+</italic>;<</td>
+
+		<td>condition²;</td>
+		<td>formula</td> 
+		<td>)</td>
+  </tr>
+
+</table>
 
 2 - [can be every formula that results in a boolean value and is used to limit the range application of the formula]
 
@@ -29,7 +41,11 @@ The Syntax for the following syntax parts is the following,
 3 - [can be every formula that results in an int or just an int variable or value]
 <table>
     <tr>
-        <td><p>\min<\p><p>\max<p><\p>\product<\p><p>\sum<\p></td><td> Type boundVariable;</td> <td> lowerbound³;</td> <td>upperbound³;</td> <td>formula)</td> 
+        <td><p>\min<\p><p>\max<p><\p>\product<\p><p>\sum<\p></td>
+		<td> Type boundVariable;</td>
+		<td> lowerbound³;</td>
+		<td>upperbound³;</td>
+		<td>formula</td> 
   </tr>
 
 </table>

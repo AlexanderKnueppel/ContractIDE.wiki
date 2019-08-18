@@ -22,7 +22,7 @@ The Syntax for the following syntax parts is the following,
     <tr>
         <td><p>\exists<\p><p>\forall<p></td>
 		<td>(</td>
-		<td><italic>"</italic> Type boundVariable; <italic>"+</italic>;<</td>
+		<td><italic>"</italic> Type boundVariable; <italic>"+</italic></td>
 
 		<td>condition²;</td>
 		<td>formula</td> 

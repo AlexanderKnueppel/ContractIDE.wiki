@@ -36,7 +36,7 @@ The Grammar supports first order logic and the laws of arithmetic. The operators
 8. (\forall ...)  (\exists ...) (\min ...) (\max ...) (\product ...) (\max ...)
 </td>
   </tr>
-
+<\table>
 
 In case of several operators with the same precedence, the operator on the left gets evaluated first.
 The grammar is defined  [here](https://github.com/AlexanderKnueppel/ContractIDE/blob/develop/plugins/de.tu-bs.ccc.contracting.core/src/de/tu_bs/ccc/contracting/core/verification/grammar/FOLZ3.g4) .

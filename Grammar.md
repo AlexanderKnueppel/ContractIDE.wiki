@@ -30,8 +30,14 @@ The Syntax for the following syntax parts is the following,
 <table>
     <tr>
         <td>(\min Type boundVariable; lowerbound³;upperbound³;formula)</td> 
+  </tr>
+<tr>
  <td>(\max Type boundVariable; lowerbound³;upperbound³;formula)</td> 
+  </tr>
+<tr>
  <td>(\product Type boundVariable; lowerbound³;upperbound³;formula)</td> 
+  </tr>
+<tr>
  <td>(\sum Type boundVariable; lowerbound³;upperbound³;formula)</td> 
     </tr>
 </table>

@@ -40,10 +40,7 @@ The Syntax for the following commands is the following,
 				<table>
 					<tr>
 						<td>(</td>
-						<td>
-							<p>\exists<\p>
-									<p>\forall<p>
-										</td>
+						<td><p>\exists<\p><p>\forall<p></td>
 										<td>Type boundVariable; +</td>
 										<td>condition²;</td>
 										<td>formula</td> 
